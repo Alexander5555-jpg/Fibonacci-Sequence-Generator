@@ -1,10 +1,28 @@
-# Fibonacci Sequence Generator – Iterative Approach
+# Fibonacci Sequence Generator
 
-#### The program generates a Fibonacci sequence using an iterative approach. The user is asked to enter a positive integer, which determines how many numbers of the Fibonacci sequence will be displayed.
+#### A simple Python program that generates the Fibonacci sequence using an iterative approach.
 
-#### The program checks whether the entered value is valid. If the user enters a number that is less than or equal to zero, or enters something that is not an integer, an appropriate error message is displayed, and the program asks for input again.
+## Features
 
-#### Once a valid number is entered, the program generates and prints the Fibonacci sequence using a for loop and two variables (a and b). Each new number is calculated as the sum of the previous two numbers.
+- Takes a positive integer from the user.
+- Generates the requested number of Fibonacci sequence elements.
+- Uses a simple `for` loop and two variables.
+- Validates user input.
+
+## Technologies
+
+- Python 3
+
+## Usage
+
+Run the program and enter a positive integer to generate the Fibonacci sequence.
+
+## Example
+
+```text
+Type in a number: 7
+0 1 1 2 3 5 8
+```
 
 ## License
 

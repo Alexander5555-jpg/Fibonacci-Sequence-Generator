@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 """
-    Fibonacci Sequence Generator – Iterative Approach: The program validates user input and uses a loop to generate and display the requested number of Fibonacci numbers.
+    Fibonacci Sequence Generator: A simple Python program that generates the Fibonacci sequence using an iterative approach.
 
     Copyright (C) 2026 Alexander Bartek <dev.alexander3892@proton.me>
 
